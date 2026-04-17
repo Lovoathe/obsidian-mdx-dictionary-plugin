@@ -1,0 +1,11 @@
+{
+	"id": "hail-mary-word",
+	"name": "Hail Mary Word",
+	"version": "1.0.1",
+	"minAppVersion": "1.0.0",
+	"description": "孤注一掷单词 - 在 Obsidian 中管理 MDX 词典和单词学习的插件",
+	"author": "lovoathe",
+	"authorUrl": "https://github.com/lovoathe",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
