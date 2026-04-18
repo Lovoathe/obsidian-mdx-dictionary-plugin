@@ -1,0 +1,11 @@
+{
+	"id": "mdx-dictionary",
+	"name": "MDX Dictionary",
+	"version": "1.0.1",
+	"minAppVersion": "1.0.0",
+	"description": "在 Obsidian 中打开本地 MDX 词典文件的插件",
+	"author": "lovoathe",
+	"authorUrl": "https://github.com/your-username",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
