@@ -16,8 +16,8 @@
 
 ### 手动安装
 1. 下载最新版本的插件文件
-2. 将文件解压到你的 Obsidian vault 的 `.obsidian/plugins/hail-mary-word/` 文件夹中
-3. 在 Obsidian 设置中启用 "Hail Mary Word" 插件
+2. 将文件解压到你的 Obsidian vault 的 `.obsidian/plugins/MDX-Dictionary/` 文件夹中
+3. 在 Obsidian 设置中启用 "MDX-Dictionary" 插件
 
 ### 开发安装
 1. 克隆此仓库到本地
